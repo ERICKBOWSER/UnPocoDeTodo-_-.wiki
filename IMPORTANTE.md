@@ -38,3 +38,10 @@ Para comparar cadenas de texto hay que usar métodos
 
 En programación orientada a objetos da igual donde se crea las variables de clase
 
+***
+
+Para importar todas las clases de un objeto se pone un "*" al final
+Ejemplo: `import java.util.*;`
+
+
+
