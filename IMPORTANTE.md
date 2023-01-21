@@ -41,7 +41,7 @@ En programación orientada a objetos da igual donde se crea las variables de cla
 ***
 
 Para importar todas las clases de un objeto se pone un "*" al final
-Ejemplo: `import java.util.*;`
+> Ejemplo: `import java.util.*;`
 
 
 
