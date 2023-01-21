@@ -29,3 +29,4 @@ El operador this sirve para hacer referencia al operador de la propia clase
 ***
 
 Para comparar cadenas de texto hay que usar métodos
+![](https://prnt.sc/C_rmmZrTB-pL)
