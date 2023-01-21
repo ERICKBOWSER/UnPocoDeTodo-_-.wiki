@@ -1,0 +1,27 @@
+
+
+El nombre de un paquete nunca puede estar en mayúscula.
+
+***
+
+La clase pública es la que se considera clase principal.
+
+***
+
+Modular consiste en separar las diferentes partes del programa.
+
+***
+
+La **encapsulación** consiste en que un dato sólo pueda ser modificado en el fichero en el que es creado. Para ello se incluye el private.
+
+***
+
+Los métodos permiten que las clases interactúen entre sí formando una unidad.
+
+***
+
+**void **indica que el método no devuelve ningún valor. Por lo que no puede llevar** return**
+
+***
+
+El operador this sirve para hacer referencia al operador de la propia clase
