@@ -1,5 +1,5 @@
-**equals**
-Sirve para comparar dos caracteres
+**equals()**
+> Sirve para comparar dos caracteres
 ***
  
 
