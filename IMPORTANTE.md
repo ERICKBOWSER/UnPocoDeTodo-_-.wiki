@@ -1,3 +1,6 @@
+Cuando un único fichero va a albergar varias clases, solo uno puede ser público y tener método main
+
+***
 
 El nombre de un paquete nunca puede estar en mayúscula.
 
