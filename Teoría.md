@@ -20,18 +20,18 @@ https://creatividadcodificada.com/wp-content/uploads/2019/07/clase-objeto.jpg
 
 Mitad lenguaje humano, mitad lenguaje de programación
 
-Acceder a propiedades
-  **nombreObjeto.propiedad = valor**
+Acceder a propiedades:
+>**nombreObjeto.propiedad = valor**
 
-Acceder a métodos
-  **nombreObjeto.metodo()**
+Acceder a métodos:
+>**nombreObjeto.metodo()**
 
 ***
 
 **Instanciar** consiste en la creación de un nuevo objeto a partir de una clase ya existente.
 
 Ejemplo:
-  **Coche Ford = new Coche()**
+>**Coche Ford = new Coche()**
 
 
 
