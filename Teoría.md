@@ -1,3 +1,7 @@
+### Constructor: es un método especial que tiene el mismo nombre que la clase y que se encarga de darle un estado inicial a nuestros objetos
+
+***
+
 ### Clase: modelo donde se redactan las características comunes de un grupo de objetos.
 
 La clase define las características comunes de los objetos.
