@@ -1,5 +1,4 @@
 
-
 El nombre de un paquete nunca puede estar en mayúscula.
 
 ***
