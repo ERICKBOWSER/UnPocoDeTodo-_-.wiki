@@ -26,7 +26,7 @@ Los métodos permiten que las clases interactúen entre sí formando una unidad.
 
 ***
 
-El operador this sirve para hacer referencia al operador de la propia clase
+El operador this sirve para hacer referencia al operador de la propia clase, de forma que se pueda diferenciar un campo de clase y un argumento con el mismo nombre.
 
 ***
 
