@@ -40,6 +40,8 @@ Ejemplo:
 ***
 
 ### Campos static
-De forma normal se crea una copia de cada instancia, esto hace que se pueda almacenar el mismo dato en varias instancias, pero si se necesita que un dato sea único hay que colocar la palabra **static** al momento de crear la variable en la que se va a almacenar el dato.
+De forma normal se crea una copia de cada instancia, esto hace que se pueda almacenar el mismo dato en varias instancias, pero si se necesita que un dato sea único hay que colocar la palabra **static** al momento de crear la variable en la que se va a almacenar el dato. De esta forma hacemos que las instancias compartan esa misma variable
+
+Ejemplo: `private static tipo nombre = dato`
 
 https://prnt.sc/f2b_jUzllx0a
