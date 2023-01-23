@@ -37,5 +37,9 @@ Acceder a métodos:
 Ejemplo:
 > `Coche Ford = new Coche()`
 
+***
+
+### Campos static
+De forma normal se crea una copia de cada instancia, esto hace que se pueda almacenar el mismo dato en varias instancias, pero si se necesita que un dato sea único hay que colocar la palabra **static** al momento de crear la variable en la que se va a almacenar el dato.
 
 https://prnt.sc/f2b_jUzllx0a
