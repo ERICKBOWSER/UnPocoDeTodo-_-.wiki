@@ -77,7 +77,9 @@ Cuando se usa dentro de otro constructor, llama a otro constructor de la clase c
 Ejemplo: `this(parametro1, parametro2, parametro3)`
 https://prnt.sc/0GO1bzqhagDe
 
+### Constructor por defecto
 
+Tiene el mismo nombre que la clase y esta vacío
 
 
 
