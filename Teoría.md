@@ -69,5 +69,15 @@ IMPORTANTE: no puede haber 2 constructores a los que se les pase los mismo pará
 
 https://prnt.sc/bCcWFY0KbZol
 
+***
+
+### this
+
+Cuando se usa dentro de otro constructor, llama a otro constructor de la clase con el que coincida el número de parámetros que se le esta pasando.
+Ejemplo: `this(parametro1, parametro2, parametro3)`
+https://prnt.sc/0GO1bzqhagDe
+
+
+
 
 
