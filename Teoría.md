@@ -44,6 +44,6 @@ De forma normal se crea una copia de cada instancia, esto hace que se pueda alma
 
 IMPORTANTE: se diferencia del resto de variables yendo en cursiva
 
-Ejemplo: `private static tipo nombre = _dato_`
+Ejemplo: `private static tipo nombre = dato`
 
 https://prnt.sc/f2b_jUzllx0a
