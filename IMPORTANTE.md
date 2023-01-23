@@ -43,5 +43,8 @@ En programación orientada a objetos da igual donde se crea las variables de cla
 Para importar todas las clases de un objeto se pone un "*" al final
 > Ejemplo: `import java.util.*;`
 
+***
+
+La forma que tienen de diferenciarse una variable y una variable de clase es que la de clase estará en _cursiva_
 
 
