@@ -48,5 +48,26 @@ Ejemplo: `private static tipo nombre = dato`
 
 https://prnt.sc/f2b_jUzllx0a
 
-IMPORTANTE: Para modificar la variable hay que poner el nombre de la clase, ya que la variable pertenece a la clase no al objeto de la clase. No se puede ni llamar ni crear un objeto para llamar a la variable estática.
+IMPORTANTE: Para modificar la variable hay que poner el nombre de la clase, ya que la variable pertenece a la clase no al objeto de la clase. No se puede ni llamar ni crear un objeto para llamar a la variable estática. Esto también se aplica a los métodos estáticos.
+
+### Métodos static
+
+A tener en cuenta: 
+* No actúan sobre objetos.
+
+* No acceden a campos de ejemplar(variables/constantes declaradas en la clase), a menos que estas sean también static.
+
+* Modo de uso: `nombreClase.nombreMetodo()`
+
+***
+
+### Sobrecarga de constructores
+
+Consiste en tener varios constructores de la misma clase.
+
+IMPORTANTE: no puede haber 2 constructores a los que se les pase los mismo parámetros. 
+
+
+
+
 
