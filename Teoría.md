@@ -67,7 +67,7 @@ Consiste en tener varios constructores de la misma clase.
 
 IMPORTANTE: no puede haber 2 constructores a los que se les pase los mismo parámetros. 
 
-
+![](https://prnt.sc/bCcWFY0KbZol)
 
 
 
