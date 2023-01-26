@@ -17,4 +17,10 @@ Clase Pojo (orden natural)
 * `<<Comparable>>` // Tiene que implementar métodos abstractos.
 * * CompareTo (objeto o Pojo)
 
+***
+### IMPORTANTE
+
+* Todos los métodos comparable tienen que implementar métodos abstractos.
+
+* No es recomendable usar la clase record.
 
