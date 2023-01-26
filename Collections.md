@@ -1,4 +1,4 @@
-## COllections
+## Collections
 * Ordenación(sort)
 * * Implementan `<<Comparable>>`
 * * * CompareTo
@@ -9,7 +9,12 @@
 
 ### Búsqueda binaria
 
-Divide la lista por la mitad y luego realiza la búsqueda del criterio a buscar. Para ello el objeto tiene que estar ordenado.
+Divide la lista por la mitad y luego realiza la búsqueda del criterio a buscar. Para ello el objeto tiene que estar ordenado(Siempre).
 
+**IMPORTANTE: todos los métodos comparable tienen que implementar métodos abstractos.**
+
+Clase Pojo (orden natural)
+* `<<Comparable>>` // Tiene que implementar métodos abstractos.
+* * CompareTo (objeto o Pojo)
 
 
