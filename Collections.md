@@ -1,4 +1,4 @@
-COllections
+## COllections
 * Ordenación(sort)
 * * Implementan `<<Comparable>>`
 * * * CompareTo
