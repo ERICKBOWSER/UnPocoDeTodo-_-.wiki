@@ -24,3 +24,9 @@ Clase Pojo (orden natural)
 
 * No es recomendable usar la clase record.
 
+***
+
+### Métodos
+`reversed()`
+* Devuelve el orden inverso
+
