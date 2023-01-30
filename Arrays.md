@@ -23,7 +23,7 @@ https://prnt.sc/Urvj7igwNc5q
 
 - No se puede meter primitivos en listas (**int**). Ya que es una clase especial que no puede tener objetos.
 
-> > Ejemplo: `List<Integer> lista = new ArrayList<>();`
+> > Ejemplo: `List<Integer> lista = new ArrayList<>(Array, Set, ArrayList);`
 
 
 
