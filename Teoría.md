@@ -1,8 +1,10 @@
-### Constructor: es un método especial que tiene el mismo nombre que la clase y que se encarga de darle un estado inicial a nuestros objetos
+### Constructor
+Es un método especial que tiene el mismo nombre que la clase y que se encarga de darle un estado inicial a nuestros objetos
 
 ***
 
-### Clase: modelo donde se redactan las características comunes de un grupo de objetos.
+### Clase
+Modelo donde se redactan las características comunes de un grupo de objetos.
 
 La clase define las características comunes de los objetos.
 
@@ -11,7 +13,8 @@ La clase define las características comunes de los objetos.
 
 ***
 
-### Objeto: Ejemplar perteneciente a una clase.
+### Objeto
+Ejemplar perteneciente a una clase.
 
 Se pueden crear diferentes objetos que pertenezcan a la misma clase.
 
@@ -20,7 +23,8 @@ https://creatividadcodificada.com/wp-content/uploads/2019/07/clase-objeto.jpg
 
 ***
 
-### Pseudocódigo: acceder a propiedades de objeto desde código
+### Pseudocódigo
+Acceder a propiedades de objeto desde código
 
 Mitad lenguaje humano, mitad lenguaje de programación
 
