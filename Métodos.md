@@ -8,7 +8,7 @@ Para comparar cadenas de texto se usan los métodos:
 
 ***
  
-
+El método random devuelve un decimal, por lo que puede que haga falta cambiar el tipo de dato
 
 
 
