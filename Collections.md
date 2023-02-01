@@ -1,4 +1,6 @@
 ## Collections
+Es un almacén de objetos dinámicos. Es decir, que puede cambiar de tamaño, no esta limitado como el array.
+
 * Ordenación(sort)
 * * Implementan `<<Comparable>>`
 * * * CompareTo
