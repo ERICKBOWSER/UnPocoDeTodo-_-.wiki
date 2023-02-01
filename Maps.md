@@ -34,6 +34,9 @@ Ejemplo: `DNI : Persona`
 * * Utilizado en concurrencia
 * * No permite nulos
 
+IMPORTANTE: la clase con la que se defina es muy importante, ya que determina algo muy importante como el orden de aparición.
+
+
 Link: https://prnt.sc/z-k0lczCMzYt
 ### Crear un mapa
 HashMap<key, value> nombreMapa = new HashMap<key, value>();
