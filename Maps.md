@@ -2,6 +2,8 @@ Un map encuentra los datos por **equals**
 
 **Clave : Valor**
 
+Link: https://prnt.sc/Th-jtTXOuAiJ
+
 Las claves son únicas.
 Los valores se pueden repetir
 
@@ -32,6 +34,34 @@ Ejemplo: `DNI : Persona`
 * * Utilizado en concurrencia
 * * No permite nulos
 
-https://prnt.sc/z-k0lczCMzYt
+Link: https://prnt.sc/z-k0lczCMzYt
+### Crear un mapa
+HashMap<key, value> nombreMapa = new HashMap<key, value>();
+
+Ejemplo: `HashMap<String, Empleado> personal = new HashMap<String, Empleado>();`
+
+### Introducir datos
+
+Se hace usando el método **put(k, v)**
+Ejemplo: `nombreMapa.put(k, v)`
+
+
+### Obtener un valor
+
+Se usa el método **get(Objecto key)**
+
+### Modificar un valor
+
+Para ello se sobrescribe el mapa que se quiere modificar, como si se creara por primera vez
+
+https://prnt.sc/qXhJY8id_QUT
+
+### Eliminar map
+
+Se hace con el método **remove()**
+Ejemplo: `nombreMapa.remove(key);`
+
+
+
 
 
