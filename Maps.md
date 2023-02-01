@@ -40,7 +40,7 @@ HashMap<key, value> nombreMapa = new HashMap<key, value>();
 
 Ejemplo: `HashMap<String, Empleado> personal = new HashMap<String, Empleado>();`
 
-### Introducir datos
+### Introducir datos(k, v)
 
 Se hace usando el método **put(k, v)**
 Ejemplo: `nombreMapa.put(k, v)`
