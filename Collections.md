@@ -22,8 +22,7 @@ Clase Pojo (orden natural)
 ***
 ### IMPORTANTE
 
-* Todos los métodos comparable tienen que implementar métodos abstractos.
-
+* Todos los métodos comparable tienen que implementar métodos abstractos. La variable con la que se hace el compareTo tiene que ser de tipo String.
 * No es recomendable usar la clase record.
 
 ***
