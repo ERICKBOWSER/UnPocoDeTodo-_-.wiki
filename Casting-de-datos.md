@@ -1,0 +1,1 @@
+Consiste en cambiar el tipo de un dato como por ejemplo convertir un double a un int.
