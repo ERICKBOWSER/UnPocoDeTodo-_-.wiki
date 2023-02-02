@@ -35,6 +35,7 @@ Ejemplo: `DNI : Persona`
 * * No permite nulos
 
 IMPORTANTE: la clase con la que se defina es muy importante, ya que determina algo muy importante como el orden de aparición.
+IMPORTANTE: el tipo de dato no puede ser primitivo, por ejemplo, si se coloca int da error, habría que colocar Integer.
 
 
 Link: https://prnt.sc/z-k0lczCMzYt
