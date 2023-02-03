@@ -85,5 +85,13 @@ https://prnt.sc/0GO1bzqhagDe
 
 Tiene el mismo nombre que la clase y esta vacío
 
+### toString()
+
+Muestra los datos, si no se coloca no se muestra nada.
+
+IMPORTANTE: al pasar los datos si se hace con textblock tiene que ser con el especificador **%s**
+
+Link: https://prnt.sc/TB2yX8WmqlD8
+
 
 
