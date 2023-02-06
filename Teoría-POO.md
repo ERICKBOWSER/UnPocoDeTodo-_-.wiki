@@ -56,6 +56,8 @@ IMPORTANTE: Para modificar la variable hay que poner el nombre de la clase, ya q
 
 ### Métodos static
 
+Se convierte en un método de clase por lo que no necesita una instancia perteneciente a la clase en la que es definida.
+
 A tener en cuenta: 
 * No actúan sobre objetos.
 
