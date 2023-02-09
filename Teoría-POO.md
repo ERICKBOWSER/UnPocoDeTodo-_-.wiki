@@ -89,6 +89,8 @@ Tiene el mismo nombre que la clase y esta vacío
 
 ### toString()
 
+No recibe parámetros.
+
 Muestra los datos, si no se coloca no se muestra nada.
 
 IMPORTANTE: al pasar los datos si se hace con textblock tiene que ser con el especificador **%s**
