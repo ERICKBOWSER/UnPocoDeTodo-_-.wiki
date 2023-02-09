@@ -47,4 +47,6 @@ Para importar todas las clases de un objeto se pone un "*" al final
 
 La forma que tienen de diferenciarse una variable y una variable de clase es que la de clase estará en _cursiva_
 
+***
 
+List es una interfaz que hereda de la clase Collection.
