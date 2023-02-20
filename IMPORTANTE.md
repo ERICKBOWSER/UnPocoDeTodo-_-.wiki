@@ -50,3 +50,13 @@ La forma que tienen de diferenciarse una variable y una variable de clase es que
 ***
 
 List es una interfaz que hereda de la clase Collection.
+
+***
+
+Si se va a colocar FINAL hay que quitar el constructor por defecto porque si no da error.
+
+
+
+
+
+
