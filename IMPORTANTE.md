@@ -55,8 +55,13 @@ List es una interfaz que hereda de la clase Collection.
 
 Si se va a colocar FINAL hay que quitar el constructor por defecto porque si no da error.
 
+***
 
+MAL - if(var == "=")
+ 
+   No hacer ya que esto compara posiciones de memoria
 
+BIEN - if(var.equalsIgnoreCase("="))
 
 
 
