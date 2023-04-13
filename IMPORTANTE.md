@@ -63,5 +63,6 @@ MAL - if(var == "=")
 
 BIEN - if(var.equalsIgnoreCase("="))
 
-
+***
+split() recibe una expresión regular
 
