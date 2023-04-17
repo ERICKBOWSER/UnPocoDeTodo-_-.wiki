@@ -66,3 +66,17 @@ BIEN - if(var.equalsIgnoreCase("="))
 ***
 split() recibe una expresión regular
 
+***
+
+Predicate solicita una lambda que devuelve un boolean
+
+![imagen](https://user-images.githubusercontent.com/92431188/232470730-cc1b5d19-13dd-42b9-b3e3-ee3837413ee3.png)
+
+***
+Stream de String
+
+![imagen](https://user-images.githubusercontent.com/92431188/232472312-5bef9f10-87f2-455b-80fb-c51b9c81a01a.png)
+
+
+
+
