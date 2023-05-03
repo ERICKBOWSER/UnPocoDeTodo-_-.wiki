@@ -77,6 +77,10 @@ Stream de String
 
 ![imagen](https://user-images.githubusercontent.com/92431188/232472312-5bef9f10-87f2-455b-80fb-c51b9c81a01a.png)
 
+***
 
+IMPORTANTE PARA TRABAJAR CON JSON
+
+![imagen](https://user-images.githubusercontent.com/92431188/235898680-3e40f830-216f-4eb2-b8d0-9086793de710.png)
 
 
