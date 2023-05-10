@@ -83,4 +83,13 @@ IMPORTANTE PARA TRABAJAR CON JSON
 
 ![imagen](https://user-images.githubusercontent.com/92431188/235898680-3e40f830-216f-4eb2-b8d0-9086793de710.png)
 
+***
+Map se usa mucho para generar y leer fichero JSON (Vico)
+
+***
+
+Optional es que puede existir o no el dato
+
+![image](https://github.com/ERICKBOWSER/UnPocoDeTodo-_-/assets/92431188/a80daabd-918e-459d-9f62-6f6d723ed354)
+
 
